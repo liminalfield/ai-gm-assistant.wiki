@@ -41,20 +41,21 @@ This version includes context retrieved from the actual source material. The mod
 > **Note:** The system prompt was the same. The only difference was the injected context from our RAG pipeline.
 
 
-- Miles Per AP by Terrain table:
-  • Plains: 6 miles/AP
-  • Coastal: 6 miles/AP
-  • Aquatic: 3 miles/AP
-  • Desert: 4 miles/AP
-  • Forest: 4 miles/AP
-  • Hills: 4 miles/AP
-  • Jungle: 2 miles/AP
-  • Mountain: 2 miles/AP
-  • Swamp: 2 miles/AP
-- Movement is measured in hexes per day traveled, or miles per AP by terrain.
-- The Basic Movement rules (p 77) incorporate an easy-to-implement interpretation of what is involved.
-- The Miles Per AP by Terrain table applies to any mode of transportation.
-- Difficult terrain can double the time for movement.
+Miles Per AP by Terrain table:
+* Plains: 6 miles/AP
+* Coastal: 6 miles/AP
+* Aquatic: 3 miles/AP
+* Desert: 4 miles/AP
+* Forest: 4 miles/AP
+* Hills: 4 miles/AP
+* Jungle: 2 miles/AP
+* Mountain: 2 miles/AP
+* Swamp: 2 miles/AP
+ 
+Movement is measured in hexes per day traveled, or miles per AP by terrain.
+The Basic Movement rules (p 77) incorporate an easy-to-implement interpretation of what is involved.
+The Miles Per AP by Terrain table applies to any mode of transportation.
+Difficult terrain can double the time for movement.
 
 Question: How do I determine how far a character can travel in a day across mixed terrain types during a hexcrawl?
 

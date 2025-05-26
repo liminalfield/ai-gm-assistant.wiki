@@ -4,7 +4,7 @@ In our experiments, we asked a locally hosted LLM the same question twice:
 
 > “How do I determine how far a character can travel in a day across mixed terrain types during a hexcrawl?”
 
-The only difference between the two tests was the use of a Retrieval-Augmented Generation (RAG) pipeline in the second example. Same model. Same system prompt. Only the second one had contextual knowledge to draw from.
+The only difference between the two tests was the use of a Retrieval-Augmented Generation (RAG) pipeline in the second example, using the same model and the same system prompt. Only the second one had contextual knowledge to draw from.
 
 ---
 

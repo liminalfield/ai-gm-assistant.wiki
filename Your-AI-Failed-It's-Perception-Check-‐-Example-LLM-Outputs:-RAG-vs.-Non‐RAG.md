@@ -70,7 +70,7 @@ Total distance = (3 x 6) + (4 x 3) = 18 + 12 = 30 miles
 
 ---
 
-## 🧠 Summary
+## Summary
 
 - **Without RAG:** The response was confident, verbose, and ultimately unhelpful. Like the bard at your local tavern.
 - **With RAG:** The response was structured, traceable, and directly based on rulebook data.
